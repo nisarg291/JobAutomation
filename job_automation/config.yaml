@@ -1,7 +1,7 @@
 # Job Automation Configuration
 
 # AI Settings
-openai_api_key: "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"  # Get from https://platform.openai.com/api-keys
+openai_api_key: "your-api-keys"  # Get from https://platform.openai.com/api-keys
 model: "gpt-4o-mini"  # Cost-effective model
 
 # Application Settings
