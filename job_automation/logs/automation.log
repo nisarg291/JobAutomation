@@ -1,0 +1,932 @@
+2026-02-16 22:13:16 - JobBot - INFO - ============================================================
+2026-02-16 22:13:16 - JobBot - INFO - ============================================================
+2026-02-16 22:13:16 - JobBot - INFO - 
+============================================================
+2026-02-16 22:13:16 - JobBot - INFO - ============================================================
+2026-02-16 22:13:16 - JobBot - INFO - Jobs Found: 0
+2026-02-16 22:13:16 - JobBot - INFO - Jobs Analyzed: 0
+2026-02-16 22:13:16 - JobBot - INFO - ============================================================
+2026-02-16 22:13:16 - JobBot - INFO - ============================================================
+2026-02-16 22:13:16 - JobBot - INFO - ============================================================
+2026-02-16 22:41:50 - JobBot - INFO - ============================================================
+2026-02-16 22:41:50 - JobBot - INFO - ============================================================
+2026-02-16 22:41:55 - JobBot - INFO - Browser closed
+2026-02-16 22:41:55 - JobBot - INFO - 
+============================================================
+2026-02-16 22:41:55 - JobBot - INFO - ============================================================
+2026-02-16 22:41:55 - JobBot - INFO - Jobs Found: 0
+2026-02-16 22:41:55 - JobBot - INFO - Jobs Analyzed: 0
+2026-02-16 22:41:55 - JobBot - INFO - ============================================================
+2026-02-16 22:41:55 - JobBot - INFO - ============================================================
+2026-02-16 22:41:55 - JobBot - INFO - ============================================================
+2026-02-16 22:47:42 - JobBot - INFO - ============================================================
+2026-02-16 22:47:42 - JobBot - INFO - 🤖 Job Application Automation Bot Started
+2026-02-16 22:47:42 - JobBot - INFO - ============================================================
+2026-02-16 22:47:42 - JobBot - INFO - 🌐 Initializing browser...
+2026-02-16 22:47:42 - JobBot - ERROR - ❌ Error: BrowserType.launch: Executable doesn't exist at C:\Users\nisar\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-02-16 22:47:43 - JobBot - INFO - Browser closed
+2026-02-16 22:47:43 - JobBot - INFO - 
+============================================================
+2026-02-16 22:47:43 - JobBot - INFO - 📊 SESSION SUMMARY
+2026-02-16 22:47:43 - JobBot - INFO - ============================================================
+2026-02-16 22:47:43 - JobBot - INFO - Jobs Found: 0
+2026-02-16 22:47:43 - JobBot - INFO - Jobs Analyzed: 0
+2026-02-16 22:47:43 - JobBot - INFO - Jobs Matched (≥90%): 0
+2026-02-16 22:47:43 - JobBot - INFO - ✅ Applications Submitted: 0
+2026-02-16 22:47:43 - JobBot - INFO - ❌ Applications Failed: 0
+2026-02-16 22:47:43 - JobBot - INFO - ============================================================
+2026-02-16 22:47:43 - JobBot - INFO - ============================================================
+2026-02-16 22:47:43 - JobBot - INFO - 🤖 Job Application Bot Stopped
+2026-02-16 22:47:43 - JobBot - INFO - ============================================================
+2026-02-16 22:49:01 - JobBot - INFO - ============================================================
+2026-02-16 22:49:01 - JobBot - INFO - 🤖 Job Application Automation Bot Started
+2026-02-16 22:49:01 - JobBot - INFO - ============================================================
+2026-02-16 22:49:01 - JobBot - INFO - 🌐 Initializing browser...
+2026-02-16 22:49:01 - JobBot - ERROR - ❌ Error: BrowserType.launch: Executable doesn't exist at C:\Users\nisar\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-02-16 22:49:02 - JobBot - INFO - Browser closed
+2026-02-16 22:49:02 - JobBot - INFO - 
+============================================================
+2026-02-16 22:49:02 - JobBot - INFO - 📊 SESSION SUMMARY
+2026-02-16 22:49:02 - JobBot - INFO - ============================================================
+2026-02-16 22:49:02 - JobBot - INFO - Jobs Found: 0
+2026-02-16 22:49:02 - JobBot - INFO - Jobs Analyzed: 0
+2026-02-16 22:49:02 - JobBot - INFO - Jobs Matched (≥90%): 0
+2026-02-16 22:49:02 - JobBot - INFO - ✅ Applications Submitted: 0
+2026-02-16 22:49:02 - JobBot - INFO - ❌ Applications Failed: 0
+2026-02-16 22:49:02 - JobBot - INFO - ============================================================
+2026-02-16 22:49:02 - JobBot - INFO - ============================================================
+2026-02-16 22:49:02 - JobBot - INFO - 🤖 Job Application Bot Stopped
+2026-02-16 22:49:02 - JobBot - INFO - ============================================================
+2026-02-16 22:56:34 - JobBot - INFO - ============================================================
+2026-02-16 22:56:34 - JobBot - INFO - 🤖 Job Application Automation Bot Started
+2026-02-16 22:56:34 - JobBot - INFO - ============================================================
+2026-02-16 22:56:34 - JobBot - INFO - 🌐 Initializing browser...
+2026-02-16 22:56:34 - JobBot - INFO - 🌐 Using Chrome profile: C:\Users\nisar\AppData\Local\Google\Chrome\User Data
+2026-02-16 22:56:35 - JobBot - WARNING - ⚠️  Could not use Chrome profile: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\nisar\AppData\Local\Google\Chrome\User Data --remote-debugging-pipe about:blank
+<launched> pid=20888
+Call log:
+  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\nisar\AppData\Local\Google\Chrome\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=20888
+  - [pid=20888] <gracefully close start>
+  - [pid=20888] <kill>
+  - [pid=20888] <will force kill>
+  - [pid=20888] taskkill stderr: ERROR: The process "20888" not found.
+  - [pid=20888] <process did exit: exitCode=21, signal=null>
+  - [pid=20888] starting temporary directories cleanup
+  - [pid=20888] finished temporary directories cleanup
+  - [pid=20888] <gracefully close end>
+
+2026-02-16 22:56:35 - JobBot - INFO - 🌐 Using regular browser
+2026-02-16 22:56:35 - JobBot - ERROR - ❌ Error: BrowserType.launch: Executable doesn't exist at C:\Users\nisar\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-02-16 22:56:35 - JobBot - INFO - Browser closed
+2026-02-16 22:56:35 - JobBot - INFO - 
+============================================================
+2026-02-16 22:56:35 - JobBot - INFO - 📊 SESSION SUMMARY
+2026-02-16 22:56:35 - JobBot - INFO - ============================================================
+2026-02-16 22:56:35 - JobBot - INFO - Jobs Found: 0
+2026-02-16 22:56:35 - JobBot - INFO - Jobs Analyzed: 0
+2026-02-16 22:56:35 - JobBot - INFO - Jobs Matched (≥90%): 0
+2026-02-16 22:56:35 - JobBot - INFO - ✅ Applications Submitted: 0
+2026-02-16 22:56:35 - JobBot - INFO - ❌ Applications Failed: 0
+2026-02-16 22:56:35 - JobBot - INFO - ============================================================
+2026-02-16 22:56:35 - JobBot - INFO - ============================================================
+2026-02-16 22:56:35 - JobBot - INFO - 🤖 Job Application Bot Stopped
+2026-02-16 22:56:35 - JobBot - INFO - ============================================================
+2026-02-16 23:01:15 - JobBot - INFO - ============================================================
+2026-02-16 23:01:15 - JobBot - INFO - 🤖 Job Application Automation Bot Started
+2026-02-16 23:01:15 - JobBot - INFO - ============================================================
+2026-02-16 23:01:15 - JobBot - INFO - 🌐 Initializing browser...
+2026-02-16 23:01:15 - JobBot - INFO - 🌐 Using Chrome profile: C:\Users\nisar\AppData\Local\Google\Chrome\User Data
+2026-02-16 23:01:16 - JobBot - WARNING - ⚠️  Could not use Chrome profile: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\nisar\AppData\Local\Google\Chrome\User Data --remote-debugging-pipe about:blank
+<launched> pid=16652
+Call log:
+  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --disable-blink-features=AutomationControlled --user-data-dir=C:\Users\nisar\AppData\Local\Google\Chrome\User Data --remote-debugging-pipe about:blank
+  - <launched> pid=16652
+  - [pid=16652] <gracefully close start>
+  - [pid=16652] <kill>
+  - [pid=16652] <will force kill>
+  - [pid=16652] taskkill stderr: ERROR: The process "16652" not found.
+  - [pid=16652] <process did exit: exitCode=21, signal=null>
+  - [pid=16652] starting temporary directories cleanup
+  - [pid=16652] finished temporary directories cleanup
+  - [pid=16652] <gracefully close end>
+
+2026-02-16 23:01:16 - JobBot - INFO - 🌐 Using regular browser
+2026-02-16 23:01:43 - JobBot - INFO - ✅ Browser initialized
+2026-02-16 23:01:47 - JobBot - INFO - ✅ Already logged into LinkedIn
+2026-02-16 23:01:47 - JobBot - INFO - 
+============================================================
+2026-02-16 23:01:47 - JobBot - INFO - 🔍 Searching: Software Developer in Remote
+2026-02-16 23:01:47 - JobBot - INFO - ============================================================
+2026-02-16 23:01:47 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Remote
+2026-02-16 23:01:47 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:02:08 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:02:08 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:02:08 - JobBot - INFO - 
+============================================================
+2026-02-16 23:02:08 - JobBot - INFO - 🔍 Searching: Software Developer in Canada
+2026-02-16 23:02:08 - JobBot - INFO - ============================================================
+2026-02-16 23:02:08 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Canada
+2026-02-16 23:02:08 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:02:23 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:02:23 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:02:23 - JobBot - INFO - 
+============================================================
+2026-02-16 23:02:23 - JobBot - INFO - 🔍 Searching: Software Developer in Toronto
+2026-02-16 23:02:23 - JobBot - INFO - ============================================================
+2026-02-16 23:02:23 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Toronto
+2026-02-16 23:02:23 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:02:40 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:02:40 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:02:40 - JobBot - INFO - 
+============================================================
+2026-02-16 23:02:40 - JobBot - INFO - 🔍 Searching: Software Developer in Montreal
+2026-02-16 23:02:40 - JobBot - INFO - ============================================================
+2026-02-16 23:02:40 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Montreal
+2026-02-16 23:02:40 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:02:55 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:02:55 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:02:55 - JobBot - INFO - 
+============================================================
+2026-02-16 23:02:55 - JobBot - INFO - 🔍 Searching: Software Developer in Vancouver
+2026-02-16 23:02:55 - JobBot - INFO - ============================================================
+2026-02-16 23:02:55 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Vancouver
+2026-02-16 23:02:55 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:03:10 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:03:11 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:03:11 - JobBot - INFO - 
+============================================================
+2026-02-16 23:03:11 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Remote
+2026-02-16 23:03:11 - JobBot - INFO - ============================================================
+2026-02-16 23:03:11 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Remote
+2026-02-16 23:03:11 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:03:26 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:03:26 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:03:26 - JobBot - INFO - 
+============================================================
+2026-02-16 23:03:26 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Canada
+2026-02-16 23:03:26 - JobBot - INFO - ============================================================
+2026-02-16 23:03:26 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Canada
+2026-02-16 23:03:26 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:03:42 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:03:42 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:03:42 - JobBot - INFO - 
+============================================================
+2026-02-16 23:03:42 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Toronto
+2026-02-16 23:03:42 - JobBot - INFO - ============================================================
+2026-02-16 23:03:42 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Toronto
+2026-02-16 23:03:42 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:03:56 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:03:56 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:03:56 - JobBot - INFO - 
+============================================================
+2026-02-16 23:03:56 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Montreal
+2026-02-16 23:03:56 - JobBot - INFO - ============================================================
+2026-02-16 23:03:56 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Montreal
+2026-02-16 23:03:56 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:04:12 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:04:12 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:04:12 - JobBot - INFO - 
+============================================================
+2026-02-16 23:04:12 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Vancouver
+2026-02-16 23:04:12 - JobBot - INFO - ============================================================
+2026-02-16 23:04:12 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Vancouver
+2026-02-16 23:04:12 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:04:27 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:04:27 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:04:27 - JobBot - INFO - 
+============================================================
+2026-02-16 23:04:27 - JobBot - INFO - 🔍 Searching: Associate Software Engineer in Remote
+2026-02-16 23:04:27 - JobBot - INFO - ============================================================
+2026-02-16 23:04:27 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Engineer in Remote
+2026-02-16 23:04:27 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Engineer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:04:44 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:04:44 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:04:44 - JobBot - INFO - 
+============================================================
+2026-02-16 23:04:44 - JobBot - INFO - 🔍 Searching: Associate Software Engineer in Canada
+2026-02-16 23:04:44 - JobBot - INFO - ============================================================
+2026-02-16 23:04:44 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Engineer in Canada
+2026-02-16 23:04:44 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Engineer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:04:59 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:04:59 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:04:59 - JobBot - INFO - 
+============================================================
+2026-02-16 23:04:59 - JobBot - INFO - 🔍 Searching: Associate Software Engineer in Toronto
+2026-02-16 23:04:59 - JobBot - INFO - ============================================================
+2026-02-16 23:04:59 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Engineer in Toronto
+2026-02-16 23:04:59 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Engineer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:05:16 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:05:16 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:05:16 - JobBot - INFO - 
+============================================================
+2026-02-16 23:05:16 - JobBot - INFO - 🔍 Searching: Associate Software Engineer in Montreal
+2026-02-16 23:05:16 - JobBot - INFO - ============================================================
+2026-02-16 23:05:16 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Engineer in Montreal
+2026-02-16 23:05:16 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Engineer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:05:33 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:05:33 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:05:33 - JobBot - INFO - 
+============================================================
+2026-02-16 23:05:33 - JobBot - INFO - 🔍 Searching: Associate Software Engineer in Vancouver
+2026-02-16 23:05:33 - JobBot - INFO - ============================================================
+2026-02-16 23:05:33 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Engineer in Vancouver
+2026-02-16 23:05:33 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Engineer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:05:48 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:05:48 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:05:48 - JobBot - INFO - 
+============================================================
+2026-02-16 23:05:48 - JobBot - INFO - 🔍 Searching: Associate Software Developer in Remote
+2026-02-16 23:05:48 - JobBot - INFO - ============================================================
+2026-02-16 23:05:48 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Developer in Remote
+2026-02-16 23:05:48 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:06:05 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:06:05 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:06:05 - JobBot - INFO - 
+============================================================
+2026-02-16 23:06:05 - JobBot - INFO - 🔍 Searching: Associate Software Developer in Canada
+2026-02-16 23:06:05 - JobBot - INFO - ============================================================
+2026-02-16 23:06:05 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Developer in Canada
+2026-02-16 23:06:05 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Developer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:06:21 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:06:21 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:06:21 - JobBot - INFO - 
+============================================================
+2026-02-16 23:06:21 - JobBot - INFO - 🔍 Searching: Associate Software Developer in Toronto
+2026-02-16 23:06:21 - JobBot - INFO - ============================================================
+2026-02-16 23:06:21 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Developer in Toronto
+2026-02-16 23:06:21 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Developer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:06:37 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:06:37 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:06:37 - JobBot - INFO - 
+============================================================
+2026-02-16 23:06:37 - JobBot - INFO - 🔍 Searching: Associate Software Developer in Montreal
+2026-02-16 23:06:37 - JobBot - INFO - ============================================================
+2026-02-16 23:06:37 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Developer in Montreal
+2026-02-16 23:06:37 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Developer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:06:53 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:06:53 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:06:53 - JobBot - INFO - 
+============================================================
+2026-02-16 23:06:53 - JobBot - INFO - 🔍 Searching: Associate Software Developer in Vancouver
+2026-02-16 23:06:53 - JobBot - INFO - ============================================================
+2026-02-16 23:06:53 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Developer in Vancouver
+2026-02-16 23:06:53 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Developer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:07:08 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:07:08 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:07:08 - JobBot - INFO - 
+============================================================
+2026-02-16 23:07:08 - JobBot - INFO - 🔍 Searching: Python Developer in Remote
+2026-02-16 23:07:08 - JobBot - INFO - ============================================================
+2026-02-16 23:07:08 - JobBot - INFO - 🔍 Searching LinkedIn: Python Developer in Remote
+2026-02-16 23:07:08 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Python%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:07:24 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:07:24 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:07:24 - JobBot - INFO - 
+============================================================
+2026-02-16 23:07:24 - JobBot - INFO - 🔍 Searching: Python Developer in Canada
+2026-02-16 23:07:24 - JobBot - INFO - ============================================================
+2026-02-16 23:07:24 - JobBot - INFO - 🔍 Searching LinkedIn: Python Developer in Canada
+2026-02-16 23:07:24 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Python%20Developer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:07:40 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:07:41 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:07:41 - JobBot - INFO - 
+============================================================
+2026-02-16 23:07:41 - JobBot - INFO - 🔍 Searching: Python Developer in Toronto
+2026-02-16 23:07:41 - JobBot - INFO - ============================================================
+2026-02-16 23:07:41 - JobBot - INFO - 🔍 Searching LinkedIn: Python Developer in Toronto
+2026-02-16 23:07:41 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Python%20Developer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:07:56 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:07:56 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:07:56 - JobBot - INFO - 
+============================================================
+2026-02-16 23:07:56 - JobBot - INFO - 🔍 Searching: Python Developer in Montreal
+2026-02-16 23:07:56 - JobBot - INFO - ============================================================
+2026-02-16 23:07:56 - JobBot - INFO - 🔍 Searching LinkedIn: Python Developer in Montreal
+2026-02-16 23:07:56 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Python%20Developer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:08:12 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:08:12 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:08:12 - JobBot - INFO - 
+============================================================
+2026-02-16 23:08:12 - JobBot - INFO - 🔍 Searching: Python Developer in Vancouver
+2026-02-16 23:08:12 - JobBot - INFO - ============================================================
+2026-02-16 23:08:12 - JobBot - INFO - 🔍 Searching LinkedIn: Python Developer in Vancouver
+2026-02-16 23:08:12 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Python%20Developer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:08:28 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:08:28 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:08:28 - JobBot - INFO - 
+============================================================
+2026-02-16 23:08:28 - JobBot - INFO - 🔍 Searching: DevOps Engineer in Remote
+2026-02-16 23:08:28 - JobBot - INFO - ============================================================
+2026-02-16 23:08:28 - JobBot - INFO - 🔍 Searching LinkedIn: DevOps Engineer in Remote
+2026-02-16 23:08:28 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=DevOps%20Engineer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:08:44 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:08:44 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:08:44 - JobBot - INFO - 
+============================================================
+2026-02-16 23:08:44 - JobBot - INFO - 🔍 Searching: DevOps Engineer in Canada
+2026-02-16 23:08:44 - JobBot - INFO - ============================================================
+2026-02-16 23:08:44 - JobBot - INFO - 🔍 Searching LinkedIn: DevOps Engineer in Canada
+2026-02-16 23:08:44 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=DevOps%20Engineer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:09:01 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:09:01 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:09:01 - JobBot - INFO - 
+============================================================
+2026-02-16 23:09:01 - JobBot - INFO - 🔍 Searching: DevOps Engineer in Toronto
+2026-02-16 23:09:01 - JobBot - INFO - ============================================================
+2026-02-16 23:09:01 - JobBot - INFO - 🔍 Searching LinkedIn: DevOps Engineer in Toronto
+2026-02-16 23:09:01 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=DevOps%20Engineer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:09:16 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:09:16 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:09:16 - JobBot - INFO - 
+============================================================
+2026-02-16 23:09:16 - JobBot - INFO - 🔍 Searching: DevOps Engineer in Montreal
+2026-02-16 23:09:16 - JobBot - INFO - ============================================================
+2026-02-16 23:09:16 - JobBot - INFO - 🔍 Searching LinkedIn: DevOps Engineer in Montreal
+2026-02-16 23:09:16 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=DevOps%20Engineer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:09:31 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:09:31 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:09:31 - JobBot - INFO - 
+============================================================
+2026-02-16 23:09:31 - JobBot - INFO - 🔍 Searching: DevOps Engineer in Vancouver
+2026-02-16 23:09:31 - JobBot - INFO - ============================================================
+2026-02-16 23:09:31 - JobBot - INFO - 🔍 Searching LinkedIn: DevOps Engineer in Vancouver
+2026-02-16 23:09:31 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=DevOps%20Engineer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:09:47 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:09:47 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:09:47 - JobBot - INFO - 
+============================================================
+2026-02-16 23:09:47 - JobBot - INFO - 🔍 Searching: Cloud Engineer in Remote
+2026-02-16 23:09:47 - JobBot - INFO - ============================================================
+2026-02-16 23:09:47 - JobBot - INFO - 🔍 Searching LinkedIn: Cloud Engineer in Remote
+2026-02-16 23:09:47 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Cloud%20Engineer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:10:03 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:10:03 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:10:03 - JobBot - INFO - 
+============================================================
+2026-02-16 23:10:03 - JobBot - INFO - 🔍 Searching: Cloud Engineer in Canada
+2026-02-16 23:10:03 - JobBot - INFO - ============================================================
+2026-02-16 23:10:03 - JobBot - INFO - 🔍 Searching LinkedIn: Cloud Engineer in Canada
+2026-02-16 23:10:03 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Cloud%20Engineer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:10:18 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:10:18 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:10:18 - JobBot - INFO - 
+============================================================
+2026-02-16 23:10:18 - JobBot - INFO - 🔍 Searching: Cloud Engineer in Toronto
+2026-02-16 23:10:18 - JobBot - INFO - ============================================================
+2026-02-16 23:10:18 - JobBot - INFO - 🔍 Searching LinkedIn: Cloud Engineer in Toronto
+2026-02-16 23:10:18 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Cloud%20Engineer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:10:34 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:10:34 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:10:34 - JobBot - INFO - 
+============================================================
+2026-02-16 23:10:34 - JobBot - INFO - 🔍 Searching: Cloud Engineer in Montreal
+2026-02-16 23:10:34 - JobBot - INFO - ============================================================
+2026-02-16 23:10:34 - JobBot - INFO - 🔍 Searching LinkedIn: Cloud Engineer in Montreal
+2026-02-16 23:10:34 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Cloud%20Engineer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:10:50 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:10:50 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:10:50 - JobBot - INFO - 
+============================================================
+2026-02-16 23:10:50 - JobBot - INFO - 🔍 Searching: Cloud Engineer in Vancouver
+2026-02-16 23:10:50 - JobBot - INFO - ============================================================
+2026-02-16 23:10:50 - JobBot - INFO - 🔍 Searching LinkedIn: Cloud Engineer in Vancouver
+2026-02-16 23:10:50 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Cloud%20Engineer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:11:06 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:11:06 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:11:06 - JobBot - INFO - 
+============================================================
+2026-02-16 23:11:06 - JobBot - INFO - 🔍 Searching: AI Developer in Remote
+2026-02-16 23:11:06 - JobBot - INFO - ============================================================
+2026-02-16 23:11:06 - JobBot - INFO - 🔍 Searching LinkedIn: AI Developer in Remote
+2026-02-16 23:11:06 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=AI%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:11:21 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:11:21 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:11:21 - JobBot - INFO - 
+============================================================
+2026-02-16 23:11:21 - JobBot - INFO - 🔍 Searching: AI Developer in Canada
+2026-02-16 23:11:21 - JobBot - INFO - ============================================================
+2026-02-16 23:11:21 - JobBot - INFO - 🔍 Searching LinkedIn: AI Developer in Canada
+2026-02-16 23:11:21 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=AI%20Developer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:11:38 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:11:38 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:11:38 - JobBot - INFO - 
+============================================================
+2026-02-16 23:11:38 - JobBot - INFO - 🔍 Searching: AI Developer in Toronto
+2026-02-16 23:11:38 - JobBot - INFO - ============================================================
+2026-02-16 23:11:38 - JobBot - INFO - 🔍 Searching LinkedIn: AI Developer in Toronto
+2026-02-16 23:11:38 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=AI%20Developer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:11:54 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:11:55 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:11:55 - JobBot - INFO - 
+============================================================
+2026-02-16 23:11:55 - JobBot - INFO - 🔍 Searching: AI Developer in Montreal
+2026-02-16 23:11:55 - JobBot - INFO - ============================================================
+2026-02-16 23:11:55 - JobBot - INFO - 🔍 Searching LinkedIn: AI Developer in Montreal
+2026-02-16 23:11:55 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=AI%20Developer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:12:10 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:12:10 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:12:10 - JobBot - INFO - 
+============================================================
+2026-02-16 23:12:10 - JobBot - INFO - 🔍 Searching: AI Developer in Vancouver
+2026-02-16 23:12:10 - JobBot - INFO - ============================================================
+2026-02-16 23:12:10 - JobBot - INFO - 🔍 Searching LinkedIn: AI Developer in Vancouver
+2026-02-16 23:12:10 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=AI%20Developer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:12:26 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:12:26 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:12:26 - JobBot - INFO - 
+============================================================
+2026-02-16 23:12:26 - JobBot - INFO - 🔍 Searching: Machine Learning Engineer in Remote
+2026-02-16 23:12:26 - JobBot - INFO - ============================================================
+2026-02-16 23:12:26 - JobBot - INFO - 🔍 Searching LinkedIn: Machine Learning Engineer in Remote
+2026-02-16 23:12:26 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Engineer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:12:41 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:12:41 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:12:41 - JobBot - INFO - 
+============================================================
+2026-02-16 23:12:41 - JobBot - INFO - 🔍 Searching: Machine Learning Engineer in Canada
+2026-02-16 23:12:41 - JobBot - INFO - ============================================================
+2026-02-16 23:12:41 - JobBot - INFO - 🔍 Searching LinkedIn: Machine Learning Engineer in Canada
+2026-02-16 23:12:41 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Engineer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:12:56 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:12:57 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:12:57 - JobBot - INFO - 
+============================================================
+2026-02-16 23:12:57 - JobBot - INFO - 🔍 Searching: Machine Learning Engineer in Toronto
+2026-02-16 23:12:57 - JobBot - INFO - ============================================================
+2026-02-16 23:12:57 - JobBot - INFO - 🔍 Searching LinkedIn: Machine Learning Engineer in Toronto
+2026-02-16 23:12:57 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Engineer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:13:12 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:13:12 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:13:12 - JobBot - INFO - 
+============================================================
+2026-02-16 23:13:12 - JobBot - INFO - 🔍 Searching: Machine Learning Engineer in Montreal
+2026-02-16 23:13:12 - JobBot - INFO - ============================================================
+2026-02-16 23:13:12 - JobBot - INFO - 🔍 Searching LinkedIn: Machine Learning Engineer in Montreal
+2026-02-16 23:13:12 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Engineer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:13:26 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:13:26 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:13:26 - JobBot - INFO - 
+============================================================
+2026-02-16 23:13:26 - JobBot - INFO - 🔍 Searching: Machine Learning Engineer in Vancouver
+2026-02-16 23:13:26 - JobBot - INFO - ============================================================
+2026-02-16 23:13:26 - JobBot - INFO - 🔍 Searching LinkedIn: Machine Learning Engineer in Vancouver
+2026-02-16 23:13:26 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Engineer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:13:42 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:13:42 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:13:42 - JobBot - INFO - 
+============================================================
+2026-02-16 23:13:42 - JobBot - INFO - 🔍 Searching: Backend Developer in Remote
+2026-02-16 23:13:42 - JobBot - INFO - ============================================================
+2026-02-16 23:13:42 - JobBot - INFO - 🔍 Searching LinkedIn: Backend Developer in Remote
+2026-02-16 23:13:42 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Backend%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:13:58 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:13:58 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:13:58 - JobBot - INFO - 
+============================================================
+2026-02-16 23:13:58 - JobBot - INFO - 🔍 Searching: Backend Developer in Canada
+2026-02-16 23:13:58 - JobBot - INFO - ============================================================
+2026-02-16 23:13:58 - JobBot - INFO - 🔍 Searching LinkedIn: Backend Developer in Canada
+2026-02-16 23:13:58 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Backend%20Developer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:14:14 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:14:14 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:14:14 - JobBot - INFO - 
+============================================================
+2026-02-16 23:14:14 - JobBot - INFO - 🔍 Searching: Backend Developer in Toronto
+2026-02-16 23:14:14 - JobBot - INFO - ============================================================
+2026-02-16 23:14:14 - JobBot - INFO - 🔍 Searching LinkedIn: Backend Developer in Toronto
+2026-02-16 23:14:14 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Backend%20Developer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:14:31 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:14:31 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:14:31 - JobBot - INFO - 
+============================================================
+2026-02-16 23:14:31 - JobBot - INFO - 🔍 Searching: Backend Developer in Montreal
+2026-02-16 23:14:31 - JobBot - INFO - ============================================================
+2026-02-16 23:14:31 - JobBot - INFO - 🔍 Searching LinkedIn: Backend Developer in Montreal
+2026-02-16 23:14:31 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Backend%20Developer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:14:47 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:14:47 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:14:47 - JobBot - INFO - 
+============================================================
+2026-02-16 23:14:47 - JobBot - INFO - 🔍 Searching: Backend Developer in Vancouver
+2026-02-16 23:14:47 - JobBot - INFO - ============================================================
+2026-02-16 23:14:47 - JobBot - INFO - 🔍 Searching LinkedIn: Backend Developer in Vancouver
+2026-02-16 23:14:47 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Backend%20Developer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:15:04 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:15:04 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:15:04 - JobBot - INFO - 
+============================================================
+2026-02-16 23:15:04 - JobBot - INFO - 🔍 Searching: Full Stack Developer in Remote
+2026-02-16 23:15:04 - JobBot - INFO - ============================================================
+2026-02-16 23:15:04 - JobBot - INFO - 🔍 Searching LinkedIn: Full Stack Developer in Remote
+2026-02-16 23:15:04 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:15:20 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:15:20 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:15:20 - JobBot - INFO - 
+============================================================
+2026-02-16 23:15:20 - JobBot - INFO - 🔍 Searching: Full Stack Developer in Canada
+2026-02-16 23:15:20 - JobBot - INFO - ============================================================
+2026-02-16 23:15:20 - JobBot - INFO - 🔍 Searching LinkedIn: Full Stack Developer in Canada
+2026-02-16 23:15:20 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Developer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:15:36 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:15:36 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:15:36 - JobBot - INFO - 
+============================================================
+2026-02-16 23:15:36 - JobBot - INFO - 🔍 Searching: Full Stack Developer in Toronto
+2026-02-16 23:15:36 - JobBot - INFO - ============================================================
+2026-02-16 23:15:36 - JobBot - INFO - 🔍 Searching LinkedIn: Full Stack Developer in Toronto
+2026-02-16 23:15:36 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Developer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:15:51 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:15:51 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:15:51 - JobBot - INFO - 
+============================================================
+2026-02-16 23:15:51 - JobBot - INFO - 🔍 Searching: Full Stack Developer in Montreal
+2026-02-16 23:15:51 - JobBot - INFO - ============================================================
+2026-02-16 23:15:51 - JobBot - INFO - 🔍 Searching LinkedIn: Full Stack Developer in Montreal
+2026-02-16 23:15:51 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Developer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:16:07 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:16:07 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:16:07 - JobBot - INFO - 
+============================================================
+2026-02-16 23:16:07 - JobBot - INFO - 🔍 Searching: Full Stack Developer in Vancouver
+2026-02-16 23:16:07 - JobBot - INFO - ============================================================
+2026-02-16 23:16:07 - JobBot - INFO - 🔍 Searching LinkedIn: Full Stack Developer in Vancouver
+2026-02-16 23:16:07 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Developer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:16:23 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:16:23 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:16:24 - JobBot - INFO - Browser closed
+2026-02-16 23:16:24 - JobBot - INFO - 
+============================================================
+2026-02-16 23:16:24 - JobBot - INFO - 📊 SESSION SUMMARY
+2026-02-16 23:16:24 - JobBot - INFO - ============================================================
+2026-02-16 23:16:24 - JobBot - INFO - Jobs Found: 0
+2026-02-16 23:16:24 - JobBot - INFO - Jobs Analyzed: 0
+2026-02-16 23:16:24 - JobBot - INFO - Jobs Matched (≥90%): 0
+2026-02-16 23:16:24 - JobBot - INFO - ✅ Applications Submitted: 0
+2026-02-16 23:16:24 - JobBot - INFO - ❌ Applications Failed: 0
+2026-02-16 23:16:24 - JobBot - INFO - ============================================================
+2026-02-16 23:16:24 - JobBot - INFO - ============================================================
+2026-02-16 23:16:24 - JobBot - INFO - 🤖 Job Application Bot Stopped
+2026-02-16 23:16:24 - JobBot - INFO - ============================================================
+2026-02-16 23:18:16 - JobBot - INFO - ============================================================
+2026-02-16 23:18:16 - JobBot - INFO - 🤖 Job Application Automation Bot Started
+2026-02-16 23:18:16 - JobBot - INFO - ============================================================
+2026-02-16 23:18:16 - JobBot - INFO - 🌐 Initializing browser...
+2026-02-16 23:18:16 - JobBot - INFO - 🌐 Launching Chrome browser...
+2026-02-16 23:18:17 - JobBot - INFO - ✅ Chrome browser initialized
+2026-02-16 23:18:17 - JobBot - INFO - ✅ Browser ready
+2026-02-16 23:18:17 - JobBot - INFO - 🔍 Navigating to LinkedIn...
+2026-02-16 23:18:23 - JobBot - INFO - ✅ Already logged into LinkedIn!
+2026-02-16 23:18:23 - JobBot - INFO - 
+============================================================
+2026-02-16 23:18:23 - JobBot - INFO - 🔍 Searching: Software Developer in Remote
+2026-02-16 23:18:23 - JobBot - INFO - ============================================================
+2026-02-16 23:18:23 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Remote
+2026-02-16 23:18:23 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:18:38 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:18:38 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:18:38 - JobBot - INFO - 
+============================================================
+2026-02-16 23:18:38 - JobBot - INFO - 🔍 Searching: Software Developer in Canada
+2026-02-16 23:18:38 - JobBot - INFO - ============================================================
+2026-02-16 23:18:38 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Canada
+2026-02-16 23:18:38 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Canada&f_TPR=r86400&f_AL=true
+2026-02-16 23:18:54 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:18:54 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:18:54 - JobBot - INFO - 
+============================================================
+2026-02-16 23:18:54 - JobBot - INFO - 🔍 Searching: Software Developer in Toronto
+2026-02-16 23:18:54 - JobBot - INFO - ============================================================
+2026-02-16 23:18:54 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Toronto
+2026-02-16 23:18:54 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Toronto&f_TPR=r86400&f_AL=true
+2026-02-16 23:19:10 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:19:10 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:19:10 - JobBot - INFO - 
+============================================================
+2026-02-16 23:19:10 - JobBot - INFO - 🔍 Searching: Software Developer in Montreal
+2026-02-16 23:19:10 - JobBot - INFO - ============================================================
+2026-02-16 23:19:10 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Montreal
+2026-02-16 23:19:10 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Montreal&f_TPR=r86400&f_AL=true
+2026-02-16 23:19:27 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:19:27 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:19:27 - JobBot - INFO - 
+============================================================
+2026-02-16 23:19:27 - JobBot - INFO - 🔍 Searching: Software Developer in Vancouver
+2026-02-16 23:19:27 - JobBot - INFO - ============================================================
+2026-02-16 23:19:27 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Vancouver
+2026-02-16 23:19:27 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Vancouver&f_TPR=r86400&f_AL=true
+2026-02-16 23:19:42 - JobBot - WARNING - ⚠️  Job list not found, trying alternative selectors...
+2026-02-16 23:19:42 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:19:42 - JobBot - INFO - 
+============================================================
+2026-02-16 23:19:42 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Remote
+2026-02-16 23:19:42 - JobBot - INFO - ============================================================
+2026-02-16 23:19:42 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Remote
+2026-02-16 23:19:42 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Remote&f_TPR=r86400&f_AL=true
+2026-02-16 23:19:42 - JobBot - INFO - 
+⏹️  Bot stopped by user
+2026-02-16 23:28:41 - JobBot - INFO - ============================================================
+2026-02-16 23:28:41 - JobBot - INFO - 🤖 Job Application Automation Bot Started
+2026-02-16 23:28:41 - JobBot - INFO - ============================================================
+2026-02-16 23:28:41 - JobBot - INFO - 🌐 Initializing browser...
+2026-02-16 23:28:42 - JobBot - INFO - 🌐 Launching Chrome browser...
+2026-02-16 23:28:42 - JobBot - INFO - ✅ Chrome browser initialized
+2026-02-16 23:28:42 - JobBot - INFO - ✅ Browser ready
+2026-02-16 23:28:42 - JobBot - INFO - 🔍 Navigating to LinkedIn...
+2026-02-16 23:28:48 - JobBot - INFO - ✅ Already logged into LinkedIn!
+2026-02-16 23:28:48 - JobBot - INFO - 
+============================================================
+2026-02-16 23:28:48 - JobBot - INFO - 🔍 Searching: Software Developer in Remote
+2026-02-16 23:28:48 - JobBot - INFO - ============================================================
+2026-02-16 23:28:48 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Remote
+2026-02-16 23:28:48 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Remote
+2026-02-16 23:29:13 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-16 23:29:13 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-16 23:29:13 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:29:13 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-16 23:29:13 - JobBot - INFO - 
+============================================================
+2026-02-16 23:29:13 - JobBot - INFO - 🔍 Searching: Software Developer in Canada
+2026-02-16 23:29:13 - JobBot - INFO - ============================================================
+2026-02-16 23:29:13 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Canada
+2026-02-16 23:29:13 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Canada
+2026-02-16 23:29:37 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-16 23:29:37 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-16 23:29:37 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-16 23:29:37 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-16 23:29:37 - JobBot - INFO - 
+============================================================
+2026-02-16 23:29:37 - JobBot - INFO - 🔍 Searching: Software Developer in Toronto
+2026-02-16 23:29:37 - JobBot - INFO - ============================================================
+2026-02-16 23:29:37 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Toronto
+2026-02-16 23:29:37 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Toronto
+2026-02-16 23:29:42 - JobBot - INFO - 
+⏹️  Bot stopped by user
+2026-02-21 21:10:03 - JobBot - INFO - ============================================================
+2026-02-21 21:10:03 - JobBot - INFO - 🤖 Job Application Automation Bot Started
+2026-02-21 21:10:03 - JobBot - INFO - ============================================================
+2026-02-21 21:10:03 - JobBot - INFO - 🌐 Initializing browser...
+2026-02-21 21:10:08 - JobBot - INFO - 🌐 Launching Chrome browser...
+2026-02-21 21:10:08 - JobBot - INFO - ✅ Chrome browser initialized
+2026-02-21 21:10:08 - JobBot - INFO - ✅ Browser ready
+2026-02-21 21:10:08 - JobBot - INFO - 🔍 Navigating to LinkedIn...
+2026-02-21 21:10:14 - JobBot - INFO - ✅ Already logged into LinkedIn!
+2026-02-21 21:10:14 - JobBot - INFO - 
+============================================================
+2026-02-21 21:10:14 - JobBot - INFO - 🔍 Searching: Software Developer in Remote
+2026-02-21 21:10:14 - JobBot - INFO - ============================================================
+2026-02-21 21:10:14 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Remote
+2026-02-21 21:10:14 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Remote
+2026-02-21 21:10:39 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:10:39 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:10:39 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:10:40 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:10:40 - JobBot - INFO - 
+============================================================
+2026-02-21 21:10:40 - JobBot - INFO - 🔍 Searching: Software Developer in Canada
+2026-02-21 21:10:40 - JobBot - INFO - ============================================================
+2026-02-21 21:10:40 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Canada
+2026-02-21 21:10:40 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Canada
+2026-02-21 21:11:03 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:11:03 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:11:03 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:11:04 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:11:04 - JobBot - INFO - 
+============================================================
+2026-02-21 21:11:04 - JobBot - INFO - 🔍 Searching: Software Developer in Toronto
+2026-02-21 21:11:04 - JobBot - INFO - ============================================================
+2026-02-21 21:11:04 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Toronto
+2026-02-21 21:11:04 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Toronto
+2026-02-21 21:11:29 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:11:29 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:11:29 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:11:29 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:11:29 - JobBot - INFO - 
+============================================================
+2026-02-21 21:11:29 - JobBot - INFO - 🔍 Searching: Software Developer in Montreal
+2026-02-21 21:11:29 - JobBot - INFO - ============================================================
+2026-02-21 21:11:29 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Montreal
+2026-02-21 21:11:29 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Montreal
+2026-02-21 21:11:54 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:11:54 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:11:54 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:11:55 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:11:55 - JobBot - INFO - 
+============================================================
+2026-02-21 21:11:55 - JobBot - INFO - 🔍 Searching: Software Developer in Vancouver
+2026-02-21 21:11:55 - JobBot - INFO - ============================================================
+2026-02-21 21:11:55 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Vancouver
+2026-02-21 21:11:55 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Vancouver
+2026-02-21 21:12:18 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:12:18 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:12:18 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:12:19 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:12:19 - JobBot - INFO - 
+============================================================
+2026-02-21 21:12:19 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Remote
+2026-02-21 21:12:19 - JobBot - INFO - ============================================================
+2026-02-21 21:12:19 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Remote
+2026-02-21 21:12:19 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Remote
+2026-02-21 21:12:44 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:12:44 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:12:44 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:12:44 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:12:44 - JobBot - INFO - 
+============================================================
+2026-02-21 21:12:44 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Canada
+2026-02-21 21:12:44 - JobBot - INFO - ============================================================
+2026-02-21 21:12:44 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Canada
+2026-02-21 21:12:44 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Canada
+2026-02-21 21:13:09 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:13:09 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:13:09 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:13:09 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:13:09 - JobBot - INFO - 
+============================================================
+2026-02-21 21:13:09 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Toronto
+2026-02-21 21:13:09 - JobBot - INFO - ============================================================
+2026-02-21 21:13:09 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Toronto
+2026-02-21 21:13:09 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Toronto
+2026-02-21 21:13:33 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:13:33 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:13:33 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:13:34 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:13:34 - JobBot - INFO - 
+============================================================
+2026-02-21 21:13:34 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Montreal
+2026-02-21 21:13:34 - JobBot - INFO - ============================================================
+2026-02-21 21:13:34 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Montreal
+2026-02-21 21:13:34 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Montreal
+2026-02-21 21:13:58 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:13:58 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:13:58 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:13:59 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:13:59 - JobBot - INFO - 
+============================================================
+2026-02-21 21:13:59 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Vancouver
+2026-02-21 21:13:59 - JobBot - INFO - ============================================================
+2026-02-21 21:13:59 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Vancouver
+2026-02-21 21:13:59 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Vancouver
+2026-02-21 21:14:23 - JobBot - WARNING - ⚠️  Container not found, trying anyway...
+2026-02-21 21:14:23 - JobBot - INFO - 📊 Found 0 job cards on page
+2026-02-21 21:14:23 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:14:24 - JobBot - INFO - 📸 Screenshot saved to logs/no_jobs_found.png
+2026-02-21 21:14:24 - JobBot - INFO - 
+============================================================
+2026-02-21 21:14:24 - JobBot - INFO - 🔍 Searching: Associate Software Engineer in Remote
+2026-02-21 21:14:24 - JobBot - INFO - ============================================================
+2026-02-21 21:14:24 - JobBot - INFO - 🔍 Searching LinkedIn: Associate Software Engineer in Remote
+2026-02-21 21:14:24 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Associate%20Software%20Engineer&location=Remote
+2026-02-21 21:14:31 - JobBot - INFO - 
+⏹️  Bot stopped by user
+2026-02-21 21:15:38 - JobBot - INFO - ============================================================
+2026-02-21 21:15:38 - JobBot - INFO - 🤖 Job Application Automation Bot Started
+2026-02-21 21:15:38 - JobBot - INFO - ============================================================
+2026-02-21 21:15:38 - JobBot - INFO - 🌐 Initializing browser...
+2026-02-21 21:15:39 - JobBot - INFO - 🌐 Connecting to Chrome...
+2026-02-21 21:15:39 - JobBot - INFO - 🔍 Looking for Chrome with remote debugging...
+2026-02-21 21:15:39 - JobBot - WARNING - ⚠️  Could not connect to existing Chrome
+2026-02-21 21:15:39 - JobBot - INFO - 💡 To use your logged-in Chrome:
+2026-02-21 21:15:39 - JobBot - INFO -    1. Run: START_CHROME.bat
+2026-02-21 21:15:39 - JobBot - INFO -    2. Then run: RUN_BOT.bat
+2026-02-21 21:15:39 - JobBot - INFO - 
+2026-02-21 21:15:39 - JobBot - INFO - 🔄 Launching fresh Chrome window...
+2026-02-21 21:15:40 - JobBot - INFO - ✅ Chrome browser launched (you'll need to login)
+2026-02-21 21:15:40 - JobBot - INFO - ✅ Browser ready
+2026-02-21 21:15:40 - JobBot - INFO - 🔍 Navigating to LinkedIn...
+2026-02-21 21:15:46 - JobBot - INFO - ✅ Already logged into LinkedIn!
+2026-02-21 21:15:46 - JobBot - INFO - 
+============================================================
+2026-02-21 21:15:46 - JobBot - INFO - 🔍 Searching: Software Developer in Remote
+2026-02-21 21:15:46 - JobBot - INFO - ============================================================
+2026-02-21 21:15:46 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Remote
+2026-02-21 21:15:46 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Remote
+2026-02-21 21:15:47 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:15:55 - JobBot - ERROR - ❌ Search error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-02-21 21:15:55 - JobBot - INFO - 📸 Error screenshot: logs/error.png
+2026-02-21 21:15:55 - JobBot - INFO - 
+============================================================
+2026-02-21 21:15:55 - JobBot - INFO - 🔍 Searching: Software Developer in Canada
+2026-02-21 21:15:55 - JobBot - INFO - ============================================================
+2026-02-21 21:15:55 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Canada
+2026-02-21 21:15:55 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Canada
+2026-02-21 21:15:57 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:16:08 - JobBot - INFO - 🔍 Looking for job listings...
+2026-02-21 21:16:08 - JobBot - INFO - 📊 Total job cards found: 0
+2026-02-21 21:16:08 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:16:09 - JobBot - INFO - 📸 Screenshot saved: logs/no_jobs.png
+2026-02-21 21:16:09 - JobBot - INFO - Current URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Canada&position=1&pageNum=0
+2026-02-21 21:16:09 - JobBot - INFO - Page title: 8,000+ Software Developer jobs in Canada
+2026-02-21 21:16:09 - JobBot - INFO - 
+============================================================
+2026-02-21 21:16:09 - JobBot - INFO - 🔍 Searching: Software Developer in Toronto
+2026-02-21 21:16:09 - JobBot - INFO - ============================================================
+2026-02-21 21:16:09 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Toronto
+2026-02-21 21:16:09 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Toronto
+2026-02-21 21:16:10 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:16:21 - JobBot - INFO - 🔍 Looking for job listings...
+2026-02-21 21:16:21 - JobBot - INFO - 📊 Total job cards found: 0
+2026-02-21 21:16:21 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:16:22 - JobBot - INFO - 📸 Screenshot saved: logs/no_jobs.png
+2026-02-21 21:16:22 - JobBot - INFO - Current URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Toronto&position=1&pageNum=0
+2026-02-21 21:16:22 - JobBot - INFO - Page title: 2,000+ Software Developer jobs in Toronto
+2026-02-21 21:16:22 - JobBot - INFO - 
+============================================================
+2026-02-21 21:16:22 - JobBot - INFO - 🔍 Searching: Software Developer in Montreal
+2026-02-21 21:16:22 - JobBot - INFO - ============================================================
+2026-02-21 21:16:22 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Montreal
+2026-02-21 21:16:22 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Montreal
+2026-02-21 21:16:23 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:16:34 - JobBot - INFO - 🔍 Looking for job listings...
+2026-02-21 21:16:34 - JobBot - INFO - 📊 Total job cards found: 0
+2026-02-21 21:16:34 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:16:36 - JobBot - INFO - 📸 Screenshot saved: logs/no_jobs.png
+2026-02-21 21:16:36 - JobBot - INFO - Current URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Montreal&position=1&pageNum=0
+2026-02-21 21:16:36 - JobBot - INFO - Page title: 1,000+ Software Developer jobs in Montreal
+2026-02-21 21:16:36 - JobBot - INFO - 
+============================================================
+2026-02-21 21:16:36 - JobBot - INFO - 🔍 Searching: Software Developer in Vancouver
+2026-02-21 21:16:36 - JobBot - INFO - ============================================================
+2026-02-21 21:16:36 - JobBot - INFO - 🔍 Searching LinkedIn: Software Developer in Vancouver
+2026-02-21 21:16:36 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Vancouver
+2026-02-21 21:16:37 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:16:48 - JobBot - INFO - 🔍 Looking for job listings...
+2026-02-21 21:16:48 - JobBot - INFO - 📊 Total job cards found: 0
+2026-02-21 21:16:48 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:16:49 - JobBot - INFO - 📸 Screenshot saved: logs/no_jobs.png
+2026-02-21 21:16:49 - JobBot - INFO - Current URL: https://www.linkedin.com/jobs/search/?keywords=Software%20Developer&location=Vancouver&position=1&pageNum=0
+2026-02-21 21:16:49 - JobBot - INFO - Page title: 795 Software Developer jobs in Vancouver
+2026-02-21 21:16:49 - JobBot - INFO - 
+============================================================
+2026-02-21 21:16:49 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Remote
+2026-02-21 21:16:49 - JobBot - INFO - ============================================================
+2026-02-21 21:16:49 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Remote
+2026-02-21 21:16:49 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Remote
+2026-02-21 21:16:50 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:17:01 - JobBot - INFO - 🔍 Looking for job listings...
+2026-02-21 21:17:01 - JobBot - INFO - 📊 Total job cards found: 0
+2026-02-21 21:17:01 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:17:03 - JobBot - INFO - 📸 Screenshot saved: logs/no_jobs.png
+2026-02-21 21:17:03 - JobBot - INFO - Current URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Remote&position=1&pageNum=0
+2026-02-21 21:17:03 - JobBot - INFO - Page title: 22,000+ Junior Java Developer jobs in Remote
+2026-02-21 21:17:03 - JobBot - INFO - 
+============================================================
+2026-02-21 21:17:03 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Canada
+2026-02-21 21:17:03 - JobBot - INFO - ============================================================
+2026-02-21 21:17:03 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Canada
+2026-02-21 21:17:03 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Canada
+2026-02-21 21:17:03 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:17:15 - JobBot - INFO - 🔍 Looking for job listings...
+2026-02-21 21:17:15 - JobBot - INFO - 📊 Total job cards found: 0
+2026-02-21 21:17:15 - JobBot - WARNING - ⚠️  No job cards found
+2026-02-21 21:17:17 - JobBot - INFO - 📸 Screenshot saved: logs/no_jobs.png
+2026-02-21 21:17:17 - JobBot - INFO - Current URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Canada&position=1&pageNum=0
+2026-02-21 21:17:17 - JobBot - INFO - Page title: 473 Junior Java Developer jobs in Canada
+2026-02-21 21:17:17 - JobBot - INFO - 
+============================================================
+2026-02-21 21:17:17 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Toronto
+2026-02-21 21:17:17 - JobBot - INFO - ============================================================
+2026-02-21 21:17:17 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Toronto
+2026-02-21 21:17:17 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Toronto
+2026-02-21 21:17:17 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:17:25 - JobBot - ERROR - ❌ Search error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-02-21 21:17:26 - JobBot - INFO - 📸 Error screenshot: logs/error.png
+2026-02-21 21:17:26 - JobBot - INFO - 
+============================================================
+2026-02-21 21:17:26 - JobBot - INFO - 🔍 Searching: Junior Java Developer in Montreal
+2026-02-21 21:17:26 - JobBot - INFO - ============================================================
+2026-02-21 21:17:26 - JobBot - INFO - 🔍 Searching LinkedIn: Junior Java Developer in Montreal
+2026-02-21 21:17:26 - JobBot - INFO - 📍 URL: https://www.linkedin.com/jobs/search/?keywords=Junior%20Java%20Developer&location=Montreal
+2026-02-21 21:17:27 - JobBot - INFO - ⏳ Waiting for page to load...
+2026-02-21 21:17:34 - JobBot - INFO - 
+⏹️  Bot stopped by user

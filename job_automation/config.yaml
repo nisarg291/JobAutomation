@@ -1,0 +1,73 @@
+# Job Automation Configuration
+
+# AI Settings
+openai_api_key: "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"  # Get from https://platform.openai.com/api-keys
+model: "gpt-4o-mini"  # Cost-effective model
+
+# Application Settings
+max_applications_per_day: 50
+batch_size: 5  # Number of jobs to apply before taking a break
+delay_between_applications: 100  # seconds (human-like delay)
+delay_between_batches: 300  # seconds (5 minutes break between batches)
+
+# Working Hours (24-hour format)
+working_hours:
+  start: "07:00"
+  end: "23:50"
+  
+# Job Matching Threshold
+min_match_score: 75 # Only apply to jobs with 90%+ match
+
+# Target Roles (will search for these)
+target_roles:
+  - "Software Developer"
+  - "Junior Java Developer"
+  - "Associate Software Engineer"
+  - "Associate Software Developer"
+  - "Python Developer"
+  - "DevOps Engineer"
+  - "Cloud Engineer"
+  - "AI Developer"
+  - "Machine Learning Engineer"
+  - "Backend Developer"
+  - "Full Stack Developer"
+
+# Locations
+target_locations:
+  - "Remote"
+  - "Canada"
+  - "Toronto"
+  - "Montreal"
+  - "Vancouver"
+
+# Job Portals
+portals:
+  linkedin:
+    enabled: true
+    easy_apply_only: true
+  workday:
+    enabled: true
+  greenhouse:
+    enabled: true
+  lever:
+    enabled: true
+
+# Browser Settings
+browser:
+  headless: false  # Set to true to hide browser
+  chrome_profile_path: ""  # Leave empty to use default, or specify path to existing Chrome profile
+
+# Notification Settings
+notifications:
+  email:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    sender_email: "nisargadalja2@gmail.com"
+    sender_password: "#@$NiAnTr369$@#"  # Use Gmail App Password
+    recipient_email: "nisargadalja2@gmail.com"
+  
+# Cache Settings
+cache:
+  enabled: true
+  cache_duration_hours: 24  # Cache job descriptions for 24 hours

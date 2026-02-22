@@ -1,0 +1,238 @@
+{
+  "personal_info": {
+    "first_name": "Nisarg",
+    "last_name": "Adalja",
+    "email": "nisargadalja2000@gmail.com",
+    "phone": "438-778-7265",
+    "linkedin": "https://linkedin.com/in/nisargadalja",
+    "github": "https://github.com/nisargadalja",
+    "portfolio": "https://nisargadalja.com",
+    "location": {
+      "city": "Toronto",
+      "state": "Ontario",
+      "country": "Canada"
+    }
+  },
+  
+  "education": [
+    {
+      "degree": "Master of Applied Computer Science",
+      "field": "Computer Science",
+      "institution": "Concordia University",
+      "location": "Montreal, Canada",
+      "start_date": "Sep 2023",
+      "graduation_year": "May 2025",
+      "gpa": ""
+    },
+    {
+      "degree": "Bachelor of Engineering",
+      "field": "Computer Engineering",
+      "institution": "Gujarat Technological University",
+      "location": "Ahmedabad, India",
+      "start_date": "Aug 2017",
+      "graduation_year": "May 2021",
+      "gpa": ""
+    }
+  ],
+  
+  "experience": [
+    {
+      "title": "Software Developer - Intern",
+      "company": "Lufa Farms",
+      "location": "Montreal, Canada",
+      "start_date": "Apr 2025",
+      "end_date": "Nov 2025",
+      "current": false,
+      "description": "Collaborated with cross-functional teams to integrate an AI chatbot into a marketplace using Spring Boot and Spring AI, handling orders, refunds, complaints, and cart management. Developed a modular React chatbot frontend with reusable components, automating FAQs and refunds, decreasing manual support effort by 25%. Containerized microservices with Docker and deployed on AWS, optimizing deployment workflows and boosting efficiency.",
+      "achievements": [
+        "Integrated AI chatbot into marketplace using Spring Boot and Spring AI for orders, refunds, complaints, and cart management",
+        "Developed modular React chatbot frontend with reusable components, decreasing manual support effort by 25%",
+        "Containerized microservices with Docker and deployed on AWS, optimizing deployment workflows"
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "company": "Tata Consultancy Services (TCS)",
+      "location": "Gandhinagar, India",
+      "start_date": "Jan 2022",
+      "end_date": "Aug 2023",
+      "current": false,
+      "description": "Migrated a monolithic application to microservices using the Strangler Fig Pattern, increasing system throughput by 40%. Designed RESTful APIs for microservices handling 20,000+ daily requests, enhancing scalability and reliability. Architected a modular, full-stack client application in Java with Spring Boot and PostgreSQL, optimizing high-concurrency backend workflows. Enhanced frontend using React with reusable components, code splitting, and lazy loading for improved performance and UX. Led Jenkins CI/CD migration with 5+ Groovy scripts, containerized 10+ microservices with Docker, and deployed on AWS, doubling weekly deployment frequency. Applied TDD with JUnit and Mockito to automate unit and integration tests, validating database and service interactions, increasing cross-team delivery efficiency by 30%.",
+      "achievements": [
+        "Migrated monolithic application to microservices using Strangler Fig Pattern, increasing system throughput by 40%",
+        "Designed RESTful APIs handling 20,000+ daily requests, enhancing scalability and reliability",
+        "Architected modular full-stack application with Java, Spring Boot, and PostgreSQL for high-concurrency workflows",
+        "Enhanced React frontend with reusable components, code splitting, and lazy loading",
+        "Led Jenkins CI/CD migration, containerized 10+ microservices with Docker on AWS, doubling deployment frequency",
+        "Applied TDD with JUnit and Mockito, increasing cross-team delivery efficiency by 30%"
+      ]
+    },
+    {
+      "title": "Java Developer",
+      "company": "RadixWeb",
+      "location": "Ahmedabad, Gujarat",
+      "start_date": "May 2021",
+      "end_date": "Dec 2021",
+      "current": false,
+      "description": "Engineered a microservices-based ERP backend integrating core financial modules with Java, Spring Boot and PostgreSQL. Applied unit and integration testing with JUnit and Mockito, validating service and database interactions to increase test coverage and cut post-release defects by 35%. Implemented asynchronous messaging with RabbitMQ between microservices, ensuring reliable service communication.",
+      "achievements": [
+        "Engineered microservices-based ERP backend with Java, Spring Boot, and PostgreSQL",
+        "Applied unit and integration testing with JUnit and Mockito, cutting post-release defects by 35%",
+        "Implemented asynchronous messaging with RabbitMQ for reliable microservice communication"
+      ]
+    },
+    {
+      "title": "Java Developer Intern",
+      "company": "AxisRay",
+      "location": "Ahmedabad, Gujarat",
+      "start_date": "Feb 2020",
+      "end_date": "Apr 2021",
+      "current": false,
+      "description": "Contributed to full-stack development of a Job Portal using Java and Spring Boot, implementing backend features for job search, filtering, applications, and profile tracking. Built frontend modules like Job Listings with Angular and JavaScript, elevating interactivity and user engagement by 20%. Resolved 100+ high-priority Jira tickets by analyzing Splunk logs, monitoring errors, and troubleshooting production issues.",
+      "achievements": [
+        "Developed full-stack Job Portal using Java, Spring Boot with job search, filtering, and tracking features",
+        "Built Angular/JavaScript frontend modules, increasing user engagement by 20%",
+        "Resolved 100+ high-priority Jira tickets through Splunk log analysis and troubleshooting"
+      ]
+    }
+  ],
+  
+  "skills": {
+    "programming_languages": ["Java", "Python", "C", "C++", "HTML", "CSS", "JavaScript", "TypeScript", "SQL", "Groovy"],
+    "frameworks": ["Spring", "Spring Boot", "Spring Security", "Spring AI", "Hibernate", "React", "Angular", "Thymeleaf", "Bootstrap", "Node.js"],
+    "backend_technologies": ["RESTful APIs", "Microservices", "Kafka", "RabbitMQ", "Spring Cloud"],
+    "databases": ["MySQL", "PostgreSQL", "MongoDB", "Redis"],
+    "cloud_platforms": ["AWS", "Google Cloud Platform (GCP)", "Azure"],
+    "devops": ["Docker", "Kubernetes", "Jenkins", "CI/CD", "Git", "GitHub", "Maven", "Terraform"],
+    "testing": ["JUnit", "Mockito", "Test-Driven Development (TDD)", "Integration Testing", "Unit Testing"],
+    "tools": ["Postman", "Swagger", "Jira", "Splunk", "IntelliJ IDEA", "VS Code"],
+    "methodologies": ["Agile/Scrum", "Object-Oriented Programming (OOP)", "Design Patterns", "Data Structures & Algorithms (DSA)", "Strangler Fig Pattern"],
+    "ai_ml": ["OpenAI API", "Spring AI", "Machine Learning", "AI Integration"],
+    "payment_integration": ["RazorPay", "Payment Gateway Integration"],
+    "security": ["JWT", "OAuth", "Spring Security", "Authentication & Authorization"]
+  },
+  
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2024",
+      "status": "Active"
+    }
+  ],
+  
+  "projects": [
+    {
+      "name": "LufaBot AI",
+      "description": "Leveraged Spring AI with OpenAI API to deliver a real-time chatbot processing 5K+ concurrent requests at 30ms latency. Designed a React conversational UI with multi-channel routing, automating queries and enhancing operational efficiency.",
+      "technologies": ["Java", "Spring Boot", "React", "Spring AI", "OpenAI API", "Microservices"],
+      "url": "",
+      "highlights": [
+        "Real-time chatbot processing 5K+ concurrent requests at 30ms latency",
+        "React conversational UI with multi-channel routing",
+        "Automated queries enhancing operational efficiency"
+      ]
+    },
+    {
+      "name": "Patient Management System",
+      "description": "Constructed a production-grade patient management platform using deployable microservices to support clinical workflows. Enabled event-driven communication via Kafka and secured JWT endpoints on AWS, ensuring reliable operations.",
+      "technologies": ["Java", "Spring Boot", "Microservices", "AWS", "Kafka", "Docker", "JWT"],
+      "url": "",
+      "highlights": [
+        "Production-grade platform with deployable microservices",
+        "Event-driven communication via Kafka",
+        "Secured JWT endpoints on AWS"
+      ]
+    },
+    {
+      "name": "Food Ordering App",
+      "description": "Built a full-stack food ordering platform with Spring Boot, MongoDB, and React, streamlining restaurant workflows. Integrated RazorPay for secure payments and enabled order tracking, enhancing user and restaurant operations.",
+      "technologies": ["Java", "Spring Boot", "React", "MongoDB", "RazorPay"],
+      "url": "",
+      "highlights": [
+        "Full-stack platform streamlining restaurant workflows",
+        "Integrated RazorPay for secure payments",
+        "Order tracking system for enhanced operations"
+      ]
+    }
+  ],
+  
+  "resume_path": "profile/Resume.pdf",
+  
+  "job_portal_credentials": {
+    "email": "nisargadalja2000@gmail.com",
+    "password": "YourSecurePassword123!"
+  },
+  
+  "application_answers": {
+    "work_authorization": {
+      "us": "Require Sponsorship",
+      "canada": "Authorized to work",
+      "default": "Authorized to work"
+    },
+    "require_sponsorship": "No (for Canada), Yes (for US)",
+    "relocation": "Yes",
+    "remote_work": "Yes",
+    "disability": "Prefer not to say",
+    "gender": "Prefer not to say",
+    "race_ethnicity": "Prefer not to say",
+    "veteran_status": "I am not a protected veteran",
+    "years_of_experience": "4",
+    "expected_salary": {
+      "min": "75000",
+      "max": "95000",
+      "currency": "CAD"
+    },
+    "notice_period": "2 weeks",
+    "start_date": "Immediately",
+    "referral": "No",
+    "willing_to_relocate": "Yes",
+    "security_clearance": "No"
+  },
+  
+  "custom_answers": {
+    "Why do you want to work here?": "I am excited about the opportunity to contribute to innovative technology solutions. With my strong background in microservices architecture, cloud deployment, and AI integration, I am passionate about building scalable systems that create real impact. I believe my experience migrating monolithic applications to microservices and working with modern tech stacks like Spring Boot, React, and AWS aligns perfectly with companies driving technological innovation.",
+    
+    "What makes you a good fit?": "I bring 4 years of hands-on experience in full-stack development with proven expertise in Java, Spring Boot, React, and cloud technologies. I've successfully migrated legacy systems to microservices (increasing throughput by 40%), designed APIs handling 20,000+ daily requests, and led CI/CD implementations that doubled deployment frequency. My strong foundation in TDD, containerization with Docker, and cloud deployment on AWS enables me to contribute effectively from day one.",
+    
+    "Describe a challenging project": "At TCS, I led the migration of a monolithic application to microservices using the Strangler Fig Pattern. The challenge was maintaining system availability while incrementally replacing components. I designed and implemented 10+ microservices with Spring Boot, established Kafka-based event-driven communication, containerized everything with Docker, and deployed on AWS. The result was a 40% increase in system throughput and doubled deployment frequency, all while maintaining zero downtime during the migration.",
+    
+    "Your greatest strength": "My greatest strength is my ability to architect and deliver scalable, production-ready systems using modern technologies. I excel at breaking down complex problems into microservices, implementing robust CI/CD pipelines, and optimizing system performance. I've consistently increased efficiency metrics - whether it's 40% throughput improvements, 30% faster delivery cycles, or 35% reduction in defects through comprehensive testing strategies.",
+    
+    "Your greatest weakness": "I sometimes dive too deep into optimizing code and architecture when simpler solutions might suffice initially. I've learned to balance perfectionism with pragmatism by adopting agile methodologies, setting clear MVPs, and using iterative development. Now I focus on delivering working solutions quickly, then refining based on actual usage patterns and performance metrics.",
+    
+    "Tell me about yourself": "I'm a Full-Stack Software Developer with a Master's in Applied Computer Science from Concordia University and 4 years of professional experience. I specialize in building scalable microservices architectures using Java, Spring Boot, and cloud technologies. At TCS, I migrated monolithic systems to microservices, increasing throughput by 40% and doubling deployment frequency. I've integrated AI chatbots using Spring AI and OpenAI, developed production-grade systems handling 20,000+ requests daily, and consistently delivered measurable improvements in system performance and team efficiency. I'm passionate about leveraging modern technologies to solve real-world problems and create impactful solutions.",
+    
+    "Why are you leaving your current job?": "I'm completing my Master's degree at Concordia University and looking for full-time opportunities where I can apply my academic learning and professional experience. My internship at Lufa Farms was an excellent opportunity to work with AI integration and microservices, and now I'm excited to join a team where I can contribute to innovative projects on a long-term basis.",
+    
+    "Where do you see yourself in 5 years?": "In 5 years, I see myself as a technical lead or senior software architect, guiding teams in building scalable, cloud-native applications. I want to deepen my expertise in distributed systems, cloud architecture, and AI integration while mentoring junior developers. I'm particularly interested in advancing in microservices architecture, event-driven systems, and DevOps practices, contributing to architectural decisions that impact business outcomes.",
+    
+    "What are your salary expectations?": "Based on my 4 years of experience, Master's degree, and proven track record of delivering scalable systems with measurable impact, I'm looking for a salary in the range of CAD $75,000 to $95,000. However, I'm flexible and open to discussing the complete compensation package including benefits, growth opportunities, and the technologies I'll be working with.",
+    
+    "Do you have experience with Agile/Scrum?": "Yes, I've worked in Agile/Scrum environments throughout my career. At TCS, I participated in daily stand-ups, sprint planning, retrospectives, and used Jira for task management and tracking. I'm comfortable with 2-week sprints, story point estimation, and collaborating in cross-functional teams. I've also contributed to breaking down large features into user stories and ensuring continuous delivery through CI/CD pipelines."
+  },
+  
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Fluent"
+    },
+    {
+      "language": "Hindi",
+      "proficiency": "Native"
+    },
+    {
+      "language": "Gujarati",
+      "proficiency": "Native"
+    }
+  ],
+  
+  "professional_summary": "Results-driven Full-Stack Software Developer with 4 years of experience specializing in microservices architecture, cloud technologies, and AI integration. Proven track record of migrating legacy systems to scalable microservices (40% throughput increase), designing high-performance APIs (20,000+ daily requests), and implementing robust CI/CD pipelines (doubled deployment frequency). Expert in Java, Spring Boot, React, AWS, Docker, and Kubernetes with strong foundation in Test-Driven Development and Agile methodologies. Recently completed Master's in Applied Computer Science from Concordia University. Passionate about building production-grade systems that deliver measurable business impact.",
+  
+  "availability": {
+    "available_from": "Immediately",
+    "notice_period": "2 weeks",
+    "work_type_preference": ["Full-time", "Remote", "Hybrid", "On-site"],
+    "contract_type": ["Permanent", "Contract"]
+  }
+}
