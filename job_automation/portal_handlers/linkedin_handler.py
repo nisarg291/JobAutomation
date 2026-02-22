@@ -127,6 +127,29 @@ class LinkedInHandler:
             self.logger.error(f"❌ Error checking login status: {e}")
             return False
     
+    def wait_for_manual_login(self, timeout_seconds=300):
+        """Wait for user to complete LinkedIn login in the opened browser window"""
+        self.logger.info("⏳ Waiting for manual LinkedIn login...")
+        self.logger.info("💡 Complete login in Chrome; bot will auto-detect and continue")
+
+        start_time = time.time()
+        while time.time() - start_time < timeout_seconds:
+            try:
+                self.page.goto('https://www.linkedin.com/feed/', wait_until='domcontentloaded', timeout=30000)
+                current_url = self.page.url
+                if 'feed' in current_url or 'mynetwork' in current_url:
+                    self.logger.info("✅ LinkedIn login detected. Continuing automation...")
+                    return True
+            except Exception as wait_error:
+                self.logger.warning(f"Login check retry due to: {wait_error}")
+
+            remaining = int(timeout_seconds - (time.time() - start_time))
+            self.logger.info(f"🔄 Still waiting for login... ({max(remaining, 0)}s left)")
+            time.sleep(5)
+
+        self.logger.error("❌ Timed out waiting for manual LinkedIn login")
+        return False
+
     def search_jobs(self, keywords, location=''):
         """Search for jobs on LinkedIn"""
         try:
