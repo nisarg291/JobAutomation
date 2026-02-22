@@ -93,7 +93,9 @@ class JobApplicationBot:
             if not self.linkedin_handler.check_login_status():
                 self.logger.warning("⚠️  Please log into LinkedIn manually in the browser")
                 self.notifier.notify_human_action_required("Please log into LinkedIn")
-                input("Press Enter after logging in...")
+                if not self.linkedin_handler.wait_for_manual_login():
+                    self.logger.error("❌ LinkedIn login was not completed. Exiting.")
+                    return
             
             # Main application loop
             self._application_loop()
